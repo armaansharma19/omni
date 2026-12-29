@@ -1,0 +1,171 @@
+# id;name;pattern;class;primary;secondary;equipment;joints(shoulder elbow wrist lowback hip knee ankle neck);tags;level
+# class M=main lift C=compound I=isolation. equipment joined by + means all are needed.
+Barbell_Bench_Press_-_Medium_Grip;Barbell Bench Press;hpush;M;ch;fd,tr;barbell+bench;32211000;press;1
+Wide-Grip_Barbell_Bench_Press;Wide-Grip Bench Press;hpush;C;ch;fd,tr;barbell+bench;32211000;press,stretch;2
+Barbell_Incline_Bench_Press_-_Medium_Grip;Incline Barbell Bench Press;hpush;M;ch;fd,tr;barbell+bench;32211000;press;1
+Decline_Barbell_Bench_Press;Decline Barbell Bench Press;hpush;C;ch;fd,tr;barbell+bench;22211000;press;2
+Dumbbell_Bench_Press;Dumbbell Bench Press;hpush;M;ch;fd,tr;dumbbell+bench;32211000;press;1
+Dumbbell_Bench_Press_with_Neutral_Grip;Neutral-Grip Dumbbell Bench Press;hpush;C;ch;fd,tr;dumbbell+bench;22111000;press;1
+Incline_Dumbbell_Press;Incline Dumbbell Press;hpush;C;ch;fd,tr;dumbbell+bench;32211000;press;1
+Hammer_Grip_Incline_DB_Bench_Press;Neutral-Grip Incline Dumbbell Press;hpush;C;ch;fd,tr;dumbbell+bench;22111000;press;1
+Decline_Dumbbell_Bench_Press;Decline Dumbbell Bench Press;hpush;C;ch;fd,tr;dumbbell+bench;22211000;press;2
+Machine_Bench_Press;Machine Chest Press;hpush;C;ch;fd,tr;machine;22100000;press;1
+Leverage_Chest_Press;Plate-Loaded Chest Press;hpush;C;ch;fd,tr;machine;22100000;press;1
+Leverage_Incline_Chest_Press;Plate-Loaded Incline Press;hpush;C;ch;fd,tr;machine;32100000;press;1
+Smith_Machine_Bench_Press;Smith Machine Bench Press;hpush;C;ch;fd,tr;smith+bench;32210000;press;1
+Smith_Machine_Incline_Bench_Press;Smith Machine Incline Press;hpush;C;ch;fd,tr;smith+bench;32210000;press;1
+Cable_Chest_Press;Cable Chest Press;hpush;C;ch;fd,tr;cable;22110000;press;1
+Dips_-_Chest_Version;Chest Dip;hpush;C;ch;tr,fd;dipbars;33200000;press,stretch;2
+Pushups;Push-Up;hpush;C;ch;tr,fd;bodyweight;22211000;press,wrist;1
+Push-Ups_With_Feet_Elevated;Feet-Elevated Push-Up;hpush;C;ch;tr,fd;bodyweight;22311000;press,wrist;2
+Incline_Push-Up;Incline Push-Up;hpush;C;ch;tr,fd;bodyweight;12210000;press,wrist;1
+Butterfly;Pec Deck;iso;I;ch;;machine;21000000;stretch;1
+Cable_Crossover;Cable Crossover;iso;I;ch;;cable;21100000;stretch;1
+Low_Cable_Crossover;Low-to-High Cable Fly;iso;I;ch;fd;cable;21100000;stretch;1
+Flat_Bench_Cable_Flyes;Flat Bench Cable Fly;iso;I;ch;;cable+bench;21100000;stretch;1
+Dumbbell_Flyes;Dumbbell Fly;iso;I;ch;;dumbbell+bench;31100000;stretch;1
+Incline_Dumbbell_Flyes;Incline Dumbbell Fly;iso;I;ch;fd;dumbbell+bench;31100000;stretch;1
+Standing_Military_Press;Barbell Overhead Press;vpush;M;fd;tr,sd;barbell;32232011;press,overhead,spineload;1
+Barbell_Shoulder_Press;Seated Barbell Shoulder Press;vpush;M;fd;tr,sd;barbell+bench;32221001;press,overhead,spineload;1
+Dumbbell_Shoulder_Press;Seated Dumbbell Shoulder Press;vpush;M;fd;tr,sd;dumbbell+bench;32211001;press,overhead;1
+Standing_Dumbbell_Press;Standing Dumbbell Press;vpush;C;fd;tr,sd;dumbbell;32222001;press,overhead;1
+Arnold_Dumbbell_Press;Arnold Press;vpush;C;fd;tr,sd;dumbbell+bench;32211001;press,overhead;2
+Machine_Shoulder_Military_Press;Machine Shoulder Press;vpush;C;fd;tr,sd;machine;32100001;press,overhead;1
+Leverage_Shoulder_Press;Plate-Loaded Shoulder Press;vpush;C;fd;tr,sd;machine;32100001;press,overhead;1
+Smith_Machine_Overhead_Shoulder_Press;Smith Machine Shoulder Press;vpush;C;fd;tr,sd;smith+bench;32210001;press,overhead;1
+Cable_Shoulder_Press;Cable Shoulder Press;vpush;C;fd;tr,sd;cable;32111001;press,overhead;1
+Two-Arm_Kettlebell_Military_Press;Kettlebell Shoulder Press;vpush;C;fd;tr,sd;kettlebell;32222001;press,overhead;2
+Side_Lateral_Raise;Dumbbell Lateral Raise;iso;I;sd;;dumbbell;31110001;raise;1
+Seated_Side_Lateral_Raise;Seated Lateral Raise;iso;I;sd;;dumbbell+bench;31100001;raise;1
+Standing_Low-Pulley_Deltoid_Raise;Cable Lateral Raise;iso;I;sd;;cable;31100001;raise,single;1
+Cable_Seated_Lateral_Raise;Seated Cable Lateral Raise;iso;I;sd;;cable+bench;31100001;raise;1
+Lateral_Raise_-_With_Bands;Band Lateral Raise;iso;I;sd;;bands;31100001;raise;1
+One-Arm_Incline_Lateral_Raise;Incline Lateral Raise;iso;I;sd;;dumbbell+bench;31100000;raise,single;2
+Upright_Barbell_Row;Barbell Upright Row;iso;I;sd;tp;barbell;32210001;raise;2
+Upright_Cable_Row;Cable Upright Row;iso;I;sd;tp;cable;32110001;raise;2
+Reverse_Flyes;Dumbbell Reverse Fly;iso;I;rd;ub;dumbbell+bench;21100000;raise;1
+Seated_Bent-Over_Rear_Delt_Raise;Seated Rear Delt Raise;iso;I;rd;ub;dumbbell+bench;21120000;raise,hinge;1
+Reverse_Machine_Flyes;Machine Reverse Fly;iso;I;rd;ub;machine;21000000;raise;1
+Cable_Rear_Delt_Fly;Cable Rear Delt Fly;iso;I;rd;ub;cable;21100000;raise;1
+Face_Pull;Face Pull;iso;I;rd;ub;cable;22100001;raise;1
+Band_Pull_Apart;Band Pull-Apart;iso;I;rd;ub;bands;21100000;raise;1
+Front_Dumbbell_Raise;Dumbbell Front Raise;iso;I;fd;;dumbbell;31110000;raise;1
+Front_Cable_Raise;Cable Front Raise;iso;I;fd;;cable;31110000;raise;1
+Bent_Over_Barbell_Row;Barbell Row;hpull;M;ub;la,bi,rd;barbell;22232100;pull,hinge,grip;1
+Reverse_Grip_Bent-Over_Rows;Underhand Barbell Row;hpull;C;ub;la,bi;barbell;22332100;pull,hinge,grip;2
+Bent_Over_Two-Dumbbell_Row;Bent-Over Dumbbell Row;hpull;C;ub;la,bi,rd;dumbbell;22132100;pull,hinge,grip;1
+One-Arm_Dumbbell_Row;One-Arm Dumbbell Row;hpull;C;ub;la,bi,rd;dumbbell+bench;22111000;pull,grip,single;1
+Dumbbell_Incline_Row;Chest-Supported Dumbbell Row;hpull;C;ub;la,bi,rd;dumbbell+bench;22100000;pull,grip;1
+Lying_T-Bar_Row;Chest-Supported T-Bar Row;hpull;C;ub;la,bi,rd;machine;22100000;pull,grip;1
+T-Bar_Row_with_Handle;T-Bar Row;hpull;C;ub;la,bi,rd;barbell;22232100;pull,hinge,grip;2
+Seated_Cable_Rows;Seated Cable Row;hpull;M;ub;la,bi,rd;cable;22120000;pull,grip;1
+Seated_One-arm_Cable_Pulley_Rows;One-Arm Cable Row;hpull;C;ub;la,bi;cable;22110000;pull,grip,single;1
+Leverage_High_Row;Plate-Loaded High Row;hpull;C;ub;la,bi,rd;machine;22100000;pull,grip;1
+Leverage_Iso_Row;Plate-Loaded Row;hpull;C;ub;la,bi,rd;machine;22100000;pull,grip;1
+Smith_Machine_Bent_Over_Row;Smith Machine Row;hpull;C;ub;la,bi,rd;smith;22132100;pull,hinge,grip;1
+Inverted_Row;Inverted Row;hpull;C;ub;la,bi,rd;barbell;22110000;pull,grip;1
+One-Arm_Kettlebell_Row;Kettlebell Row;hpull;C;ub;la,bi,rd;kettlebell;22122000;pull,hinge,grip,single;1
+Pullups;Pull-Up;vpull;M;la;bi,ub;pullupbar;33200000;pull,hang,grip;2
+Chin-Up;Chin-Up;vpull;M;la;bi,ub;pullupbar;33300000;pull,hang,grip;2
+V-Bar_Pullup;Neutral-Grip Pull-Up;vpull;C;la;bi,ub;pullupbar;33100000;pull,hang,grip;2
+Weighted_Pull_Ups;Weighted Pull-Up;vpull;M;la;bi,ub;pullupbar;33200000;pull,hang,grip;3
+Band_Assisted_Pull-Up;Band-Assisted Pull-Up;vpull;C;la;bi,ub;pullupbar+bands;22200000;pull,hang,grip;1
+Wide-Grip_Lat_Pulldown;Wide-Grip Lat Pulldown;vpull;M;la;bi,ub;cable;22200000;pull,hang,grip;1
+Close-Grip_Front_Lat_Pulldown;Close-Grip Lat Pulldown;vpull;C;la;bi,ub;cable;22200000;pull,hang,grip;1
+V-Bar_Pulldown;V-Bar Pulldown;vpull;C;la;bi,ub;cable;22100000;pull,hang,grip;1
+Underhand_Cable_Pulldowns;Underhand Pulldown;vpull;C;la;bi,ub;cable;22300000;pull,hang,grip;1
+One_Arm_Lat_Pulldown;One-Arm Lat Pulldown;vpull;C;la;bi,ub;cable;22100000;pull,hang,grip,single;1
+Straight-Arm_Pulldown;Straight-Arm Pulldown;iso;I;la;;cable;21110000;hang;1
+Rope_Straight-Arm_Pulldown;Rope Straight-Arm Pulldown;iso;I;la;;cable;21110000;hang;1
+Bent-Arm_Dumbbell_Pullover;Dumbbell Pullover;iso;I;la;ch;dumbbell+bench;32110000;hang,stretch;2
+Barbell_Shrug;Barbell Shrug;iso;I;tp;fo;barbell;11220003;grip,spineload;1
+Dumbbell_Shrug;Dumbbell Shrug;iso;I;tp;fo;dumbbell;11110003;grip;1
+Barbell_Curl;Barbell Curl;iso;I;bi;fo;barbell;13310000;curl,grip;1
+EZ-Bar_Curl;EZ-Bar Curl;iso;I;bi;fo;ezbar;13210000;curl,grip;1
+Dumbbell_Bicep_Curl;Dumbbell Curl;iso;I;bi;fo;dumbbell;13210000;curl,grip;1
+Seated_Dumbbell_Curl;Seated Dumbbell Curl;iso;I;bi;fo;dumbbell+bench;13200000;curl,grip;1
+Incline_Dumbbell_Curl;Incline Dumbbell Curl;iso;I;bi;;dumbbell+bench;23200000;curl,stretch,grip;1
+Hammer_Curls;Hammer Curl;iso;I;bi;fo;dumbbell;13110000;curl,grip;1
+Preacher_Curl;Preacher Curl;iso;I;bi;;barbell+bench;13300000;curl,grip;1
+Machine_Preacher_Curls;Machine Preacher Curl;iso;I;bi;;machine;13200000;curl,grip;1
+Machine_Bicep_Curl;Machine Curl;iso;I;bi;;machine;13200000;curl,grip;1
+Standing_Biceps_Cable_Curl;Cable Curl;iso;I;bi;fo;cable;13210000;curl,grip;1
+Cable_Hammer_Curls_-_Rope_Attachment;Rope Hammer Curl;iso;I;bi;fo;cable;13110000;curl,grip;1
+Overhead_Cable_Curl;High Cable Curl;iso;I;bi;;cable;23200000;curl,raise;1
+Concentration_Curls;Concentration Curl;iso;I;bi;;dumbbell;13200000;curl,grip,single;1
+Close-Grip_Barbell_Bench_Press;Close-Grip Bench Press;hpush;C;tr;ch,fd;barbell+bench;23311000;press,extend;1
+Smith_Machine_Close-Grip_Bench_Press;Smith Close-Grip Bench Press;hpush;C;tr;ch,fd;smith+bench;23310000;press,extend;1
+Dips_-_Triceps_Version;Triceps Dip;hpush;C;tr;ch,fd;dipbars;33200000;press,extend,stretch;2
+Dip_Machine;Machine Dip;hpush;C;tr;ch;machine;23100000;press,extend;1
+Push-Ups_-_Close_Triceps_Position;Close-Grip Push-Up;hpush;C;tr;ch,fd;bodyweight;23311000;press,extend,wrist;1
+Bench_Dips;Bench Dip;hpush;C;tr;ch,fd;bench;33310000;press,extend,stretch,wrist;2
+Triceps_Pushdown;Cable Pushdown;iso;I;tr;;cable;12110000;extend;1
+Triceps_Pushdown_-_Rope_Attachment;Rope Pushdown;iso;I;tr;;cable;12110000;extend;1
+Triceps_Pushdown_-_V-Bar_Attachment;V-Bar Pushdown;iso;I;tr;;cable;12110000;extend;1
+Triceps_Overhead_Extension_with_Rope;Overhead Rope Extension;iso;I;tr;;cable;23110000;extend,overhead;1
+EZ-Bar_Skullcrusher;EZ-Bar Skull Crusher;iso;I;tr;;ezbar+bench;13200000;extend;1
+Lying_Dumbbell_Tricep_Extension;Lying Dumbbell Triceps Extension;iso;I;tr;;dumbbell+bench;13100000;extend;1
+Standing_Dumbbell_Triceps_Extension;Overhead Dumbbell Extension;iso;I;tr;;dumbbell;23210000;extend,overhead;1
+Machine_Triceps_Extension;Machine Triceps Extension;iso;I;tr;;machine;13100000;extend;1
+Tricep_Dumbbell_Kickback;Dumbbell Kickback;iso;I;tr;;dumbbell;12120000;extend,hinge;1
+Barbell_Squat;Barbell Back Squat;squat;M;qu;gl,ad;barbell;21133320;kneebend,spineload;1
+Front_Barbell_Squat;Front Squat;squat;M;qu;gl;barbell;22322320;kneebend,spineload,wrist;2
+Smith_Machine_Squat;Smith Machine Squat;squat;C;qu;gl,ad;smith;21122320;kneebend,spineload;1
+Goblet_Squat;Goblet Squat;squat;C;qu;gl,ad;dumbbell;11122220;kneebend;1
+Dumbbell_Squat;Dumbbell Squat;squat;C;qu;gl,ad;dumbbell;11122220;kneebend,grip;1
+Bodyweight_Squat;Bodyweight Squat;squat;C;qu;gl;bodyweight;00011220;kneebend;1
+Hack_Squat;Hack Squat Machine;squat;C;qu;gl;machine;10022320;kneebend;1
+Leg_Press;Leg Press;squat;M;qu;gl,ad;machine;00022310;kneebend;1
+Narrow_Stance_Leg_Press;Narrow-Stance Leg Press;squat;C;qu;gl;machine;00022320;kneebend;1
+Box_Squat;Box Squat;squat;C;qu;gl,ha;barbell+bench;21133210;kneebend,spineload;2
+Zercher_Squats;Zercher Squat;squat;C;qu;gl;barbell;13222320;kneebend,spineload;3
+Barbell_Lunge;Barbell Lunge;lunge;C;qu;gl,ad;barbell;21122320;kneebend,singleleg,spineload;2
+Dumbbell_Lunges;Dumbbell Lunge;lunge;C;qu;gl,ad;dumbbell;11112320;kneebend,singleleg,grip;1
+Dumbbell_Rear_Lunge;Dumbbell Reverse Lunge;lunge;C;qu;gl,ad;dumbbell;11112220;kneebend,singleleg,grip;1
+Bodyweight_Walking_Lunge;Walking Lunge;lunge;C;qu;gl,ad;bodyweight;00012220;kneebend,singleleg;1
+Split_Squat_with_Dumbbells;Dumbbell Split Squat;lunge;C;qu;gl,ad;dumbbell;11112320;kneebend,singleleg,grip;1
+Smith_Single-Leg_Split_Squat;Smith Machine Split Squat;lunge;C;qu;gl,ad;smith;11112320;kneebend,singleleg;1
+Dumbbell_Step_Ups;Dumbbell Step-Up;lunge;C;qu;gl;dumbbell+bench;11112220;kneebend,singleleg,grip;1
+Leg_Extensions;Leg Extension;iso;I;qu;;machine;00000300;kneeext;1
+Single-Leg_Leg_Extension;Single-Leg Extension;iso;I;qu;;machine;00000300;kneeext,single;1
+Barbell_Deadlift;Barbell Deadlift;hinge;M;gl;ha,lb,qu,tp;barbell;21233210;hinge,spinebend,grip;2
+Sumo_Deadlift;Sumo Deadlift;hinge;M;gl;qu,ha,ad,lb;barbell;21223220;hinge,spinebend,grip;2
+Trap_Bar_Deadlift;Trap Bar Deadlift;hinge;M;gl;qu,ha,lb,tp;trapbar;21122210;hinge,spinebend,grip;1
+Romanian_Deadlift;Romanian Deadlift;hinge;M;ha;gl,lb;barbell;11233100;hinge,spinebend,grip;1
+Stiff-Legged_Dumbbell_Deadlift;Dumbbell Romanian Deadlift;hinge;M;ha;gl,lb;dumbbell;11133100;hinge,spinebend,grip;1
+Smith_Machine_Stiff-Legged_Deadlift;Smith Machine Romanian Deadlift;hinge;C;ha;gl,lb;smith;11133100;hinge,spinebend,grip;1
+Kettlebell_One-Legged_Deadlift;Single-Leg Kettlebell Deadlift;hinge;C;ha;gl,lb;kettlebell;11123110;hinge,spinebend,singleleg,grip;2
+Good_Morning;Good Morning;hinge;C;ha;gl,lb;barbell;21133100;hinge,spinebend,spineload;3
+Barbell_Hip_Thrust;Barbell Hip Thrust;hinge;C;gl;ha;barbell+bench;00012200;thrust;1
+Barbell_Glute_Bridge;Barbell Glute Bridge;hinge;C;gl;ha;barbell;00012200;thrust;1
+Butt_Lift_Bridge;Glute Bridge;hinge;C;gl;ha;bodyweight;00011100;thrust;1
+Single_Leg_Glute_Bridge;Single-Leg Glute Bridge;hinge;C;gl;ha;bodyweight;00012100;thrust,singleleg;1
+Pull_Through;Cable Pull-Through;hinge;C;gl;ha;cable;11122000;hinge,grip;1
+One-Legged_Cable_Kickback;Cable Glute Kickback;iso;I;gl;;cable;00012000;singleleg,single;1
+Glute_Kickback;Bodyweight Glute Kickback;iso;I;gl;;bodyweight;00112000;single;1
+Hyperextensions_Back_Extensions;Back Extension;hinge;C;gl;ha,lb;romanchair;00022000;hinge,spinebend;1
+Lying_Leg_Curls;Lying Leg Curl;iso;I;ha;;machine;00001200;legcurl;1
+Seated_Leg_Curl;Seated Leg Curl;iso;I;ha;;machine;00001200;legcurl;1
+Standing_Leg_Curl;Standing Leg Curl;iso;I;ha;;machine;00001200;legcurl,single;1
+Natural_Glute_Ham_Raise;Nordic Curl;iso;I;ha;;bodyweight;00012300;legcurl;3
+Seated_Band_Hamstring_Curl;Band Leg Curl;iso;I;ha;;bands;00001200;legcurl;1
+Standing_Calf_Raises;Standing Calf Raise Machine;iso;I;ca;;machine;10010031;calf,spineload;1
+Seated_Calf_Raise;Seated Calf Raise;iso;I;ca;;machine;00000130;calf;1
+Calf_Press_On_The_Leg_Press_Machine;Leg Press Calf Raise;iso;I;ca;;machine;00000130;calf;1
+Standing_Dumbbell_Calf_Raise;Dumbbell Calf Raise;iso;I;ca;;dumbbell;00100030;calf,grip;1
+Smith_Machine_Calf_Raise;Smith Machine Calf Raise;iso;I;ca;;smith;10010030;calf,spineload;1
+Donkey_Calf_Raises;Bodyweight Calf Raise;iso;I;ca;;bodyweight;00000030;calf;1
+Cable_Crunch;Kneeling Cable Crunch;iso;I;ab;;cable;11120000;spinebend;1
+Ab_Crunch_Machine;Machine Crunch;iso;I;ab;;machine;00020000;spinebend;1
+Hanging_Leg_Raise;Hanging Leg Raise;iso;I;ab;fo;pullupbar;22112000;hang,grip,hipflex;2
+Knee_Hip_Raise_On_Parallel_Bars;Captain's Chair Knee Raise;iso;I;ab;;dipbars;11012000;hipflex;1
+Reverse_Crunch;Reverse Crunch;iso;I;ab;;bodyweight;00012000;spinebend,hipflex;1
+Crunches;Crunch;iso;I;ab;;bodyweight;00010001;spinebend;1
+Decline_Crunch;Decline Crunch;iso;I;ab;;bench;00021001;spinebend;1
+Ab_Roller;Ab Wheel Rollout;iso;I;ab;la;abwheel;22120000;spineload;3
+Dead_Bug;Dead Bug;iso;I;ab;;bodyweight;00001000;hipflex;1
+Pallof_Press;Pallof Press;iso;I;ab;;cable;11010000;single;1
+Standing_Cable_Wood_Chop;Cable Wood Chop;iso;I;ab;;cable;21120000;twist,single;1
+Thigh_Adductor;Hip Adduction Machine;iso;I;ad;;machine;00002000;hipspread;1
+Thigh_Abductor;Hip Abduction Machine;iso;I;av;gl;machine;00002000;hipspread;1
+Palms-Up_Barbell_Wrist_Curl_Over_A_Bench;Wrist Curl;iso;I;fo;;barbell+bench;01300000;wrist,grip;1
